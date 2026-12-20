@@ -22,7 +22,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import type { UIMessage } from "ai"
 import { cl } from "../lib/utils"
 import { Button } from "./button"
-import { CustomSendIcon } from "@virgositesdev/icons/icon"
+import { CustomSendIcon } from "@virgo-srl/icons/icon"
 import { ShimmerText } from "./shimmer-text"
 import type { MultiQuestionState, SuggestedAnswers } from "../lib/types"
 
@@ -152,7 +152,8 @@ export function usePromptGroup(messages: UIMessage[]): MultiQuestionState | null
 
     for (const part of message.parts ?? []) {
       const asked = getCompletedToolOutput(part, "askQuestionTool") as
-        MultiQuestionState["questions"][number] | null
+        | MultiQuestionState["questions"][number]
+        | null
       if (asked?.question) {
         collected.push({
           question: asked.question,

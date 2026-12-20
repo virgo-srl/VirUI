@@ -12,9 +12,9 @@
 
 import { useEffect, useRef, useState } from "react"
 import { firstChild } from "../lib/utils"
-import { createWarnings } from "@virgositesdev/design-rules"
-import { Chevron } from "@virgositesdev/icons/icon"
-import { IconDirection } from "@virgositesdev/icons/types"
+import { createWarnings } from "@virgo-srl/design-rules"
+import { Chevron } from "@virgo-srl/icons/icon"
+import { IconDirection } from "@virgo-srl/icons/types"
 
 /** Nomi legati una volta sola: le chiamate sotto prendono solo codice e dettaglio. Uno per componente. */
 const warn = createWarnings("Person")

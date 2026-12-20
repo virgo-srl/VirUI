@@ -21,8 +21,8 @@
 
 "use client"
 
-import { Arrow } from "@virgositesdev/icons/icon"
-import { IconDirection } from "@virgositesdev/icons/types"
+import { Arrow } from "@virgo-srl/icons/icon"
+import { IconDirection } from "@virgo-srl/icons/types"
 import {
   cloneElement,
   CSSProperties,
@@ -38,7 +38,7 @@ import {
 } from "react"
 import { useIsMobile } from "../hooks/hooks"
 import { cl } from "../lib/utils"
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 
 const warn = createWarnings("Carousel")
 

@@ -1,7 +1,6 @@
 export const meta = {
   title: "branding",
-  description:
-    "Marchi propri e di terzi. Si usano come sono: non si ricolorano né si deformano.",
+  description: "Marchi propri e di terzi. Si usano come sono: non si ricolorano né si deformano.",
 }
 
 Sono i marchi: i propri (Wezy, Virgo) e quelli dei servizi che l'app integra
@@ -15,18 +14,23 @@ regola in più.
   linee guida del proprietario vietano di alterarli - e per i propri è la
   ragione stessa per cui esiste un marchio.
 
-  In pratica: niente `className` di colore, niente `color`, e `size` che resta
-  l'unica cosa da toccare.
+In pratica: niente `className` di colore, niente `color`, e `size` che resta
+l'unica cosa da toccare.
+
 </Warning>
 
 ```tsx
-import { Google, Dropbox } from "@virgositesdev/icons/icon"
+import { Google, Dropbox } from "@virgo-srl/icons/icon"
 
-{/* Giusto: si dà solo la misura. */}
-<Google size={24} />
+{
+  /* Giusto: si dà solo la misura. */
+}
+;<Google size={24} />
 
-{/* Sbagliato: il marchio non è più quello. */}
-<Google size={24} className="text-muted-foreground" />
+{
+  /* Sbagliato: il marchio non è più quello. */
+}
+;<Google size={24} className="text-muted-foreground" />
 ```
 
 Se serve un'icona monocroma per un servizio - in una lista densa, dove i

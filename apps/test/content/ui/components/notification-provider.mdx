@@ -12,7 +12,9 @@ export const meta = {
 
 // da qualsiasi punto dell'app
 notify({ title: "Documento caricato", duration: 3000 })`}
+
 >
+
   <NotificationProviderDemo />
 </Preview>
 
@@ -25,8 +27,8 @@ Due passi, e nessun contesto da avvolgere:
 2. si chiama `notify()` da dove serve.
 
 ```tsx
-import { NotificationProvider } from "@virgositesdev/ui/components/notification-provider"
-import { notify, dismiss } from "@virgositesdev/ui/lib/notifications"
+import { NotificationProvider } from "@virgo-srl/ui/components/notification-provider"
+import { notify, dismiss } from "@virgo-srl/ui/lib/notifications"
 
 notify({ title: "Documento caricato", duration: 3000 })
 ```
@@ -35,11 +37,10 @@ notify({ title: "Documento caricato", duration: 3000 })
 per chiuderla prima della scadenza.
 
 <Note title="'Provider' senza Context">
-  Il nome dice il ruolo - si monta una volta in cima e rende la funzionalità
-  disponibile a tutto il resto - ma sotto non c'è un `createContext`: c'è uno
-  store a livello di modulo. Per questo `notify()` funziona anche da dove un
-  Context non si potrebbe leggere, e per questo il componente **non prende
-  `children`**: non avvolge l'albero, sta nello slot dove vuoi le notifiche.
+  Il nome dice il ruolo - si monta una volta in cima e rende la funzionalità disponibile a tutto il
+  resto - ma sotto non c'è un `createContext`: c'è uno store a livello di modulo. Per questo
+  `notify()` funziona anche da dove un Context non si potrebbe leggere, e per questo il componente
+  **non prende `children`**: non avvolge l'albero, sta nello slot dove vuoi le notifiche.
 </Note>
 
 ## Posizione
@@ -52,8 +53,8 @@ impone una. In un'app di solito è `fixed`, ancorato a un angolo.
 ```
 
 <Note>
-  L'anteprima qui sopra usa `absolute` dentro il riquadro invece di `fixed`, per
-  non coprire questa pagina. In un'app reale va `fixed`.
+  L'anteprima qui sopra usa `absolute` dentro il riquadro invece di `fixed`, per non coprire questa
+  pagina. In un'app reale va `fixed`.
 </Note>
 
 ## Cosa fa da sé
@@ -77,10 +78,10 @@ prima che il riquadro sia uscito.
 
 ## Funzioni
 
-Da `@virgositesdev/ui/lib/notifications`:
+Da `@virgo-srl/ui/lib/notifications`:
 
-| Funzione            | Firma                                | Cosa fa                                  |
-| ------------------- | ------------------------------------ | ---------------------------------------- |
-| `notify`            | `(item: NotificationProps) => string` | Accoda una notifica, restituisce l'id.   |
-| `dismiss`           | `(id: string) => void`               | Chiude quella notifica.                  |
-| `useNotifications`  | `() => NotificationItem[]`           | La lista corrente; la usa il provider.   |
+| Funzione           | Firma                                 | Cosa fa                                |
+| ------------------ | ------------------------------------- | -------------------------------------- |
+| `notify`           | `(item: NotificationProps) => string` | Accoda una notifica, restituisce l'id. |
+| `dismiss`          | `(id: string) => void`                | Chiude quella notifica.                |
+| `useNotifications` | `() => NotificationItem[]`            | La lista corrente; la usa il provider. |

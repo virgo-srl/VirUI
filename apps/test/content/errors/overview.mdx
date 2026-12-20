@@ -1,7 +1,7 @@
 export const meta = {
   title: "Errors",
   description:
-    "Il sistema di codici di @virgositesdev/design-rules: codici leggibili per le persone, CUID stabili per il codice.",
+    "Il sistema di codici di @virgo-srl/design-rules: codici leggibili per le persone, CUID stabili per il codice.",
 }
 
 ## Perché un codice
@@ -22,7 +22,7 @@ Il codice è un'etichetta per le persone e come tale può cambiare (rinumerazion
 Il nome del componente si lega una volta sola per file con `createWarnings`, poi le chiamate prendono solo CUID ed eventuale dettaglio (una rilevazione davvero automatica non è affidabile: JS non offre introspezione del chiamante e gli stack trace sono minificati in produzione).
 
 ```tsx
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 
 const warn = createWarnings("Section")
 

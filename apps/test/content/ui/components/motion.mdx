@@ -1,5 +1,5 @@
 import { MotionDemo, SwapDemo } from "@/components/docs/demos"
-import { Motion, Reveal, Swap } from "@virgositesdev/ui/components/motion"
+import { Motion, Reveal, Swap } from "@virgo-srl/ui/components/motion"
 
 export const meta = {
   title: "Motion",
@@ -8,10 +8,9 @@ export const meta = {
 }
 
 <Callout tone="note" title="Sostituisce Animated">
-  Questo componente è nuovo e sostituisce `Animated`, deprecato a causa dei
-  problemi della View Transition API (congelava l'intera pagina durante
-  l'animazione). Qui non c'è nessuna API di browser: solo classi, `transition`,
-  e le variabili di `transitions.css`.
+  Questo componente è nuovo e sostituisce `Animated`, deprecato a causa dei problemi della View
+  Transition API (congelava l'intera pagina durante l'animazione). Qui non c'è nessuna API di
+  browser: solo classi, `transition`, e le variabili di `transitions.css`.
 </Callout>
 
 `Motion` ha una sola cosa da sapere, `open`. Due gli assi che muove, in modo
@@ -46,23 +45,17 @@ muoversi senza toccare il contenuto, e viceversa.
 <Variants columns={3}>
   <Variant label="space x">
     <Motion space="x" open className="min-w-[12ch] max-w-[40ch]">
-      <div className="rounded-[12px] border p-3 text-sm">
-        Una colonna che si apre e si chiude
-      </div>
+      <div className="rounded-[12px] border p-3 text-sm">Una colonna che si apre e si chiude</div>
     </Motion>
   </Variant>
   <Variant label="space y">
     <Motion space="y" open>
-      <div className="rounded-[12px] border p-3 text-sm">
-        Una riga che si apre e si chiude
-      </div>
+      <div className="rounded-[12px] border p-3 text-sm">Una riga che si apre e si chiude</div>
     </Motion>
   </Variant>
   <Variant label="space none">
     <Motion space="none" entry="fade" className="pointer-events-none">
-      <div className="rounded-[12px] border p-3 text-sm">
-        Compare e sparisce al suo posto
-      </div>
+      <div className="rounded-[12px] border p-3 text-sm">Compare e sparisce al suo posto</div>
     </Motion>
   </Variant>
 </Variants>
@@ -120,23 +113,23 @@ quando serve solo il taglio, senza animazione.
 
 ### Motion
 
-| Prop             | Tipo                                        | Default     |
-| ---------------- | ------------------------------------------- | ----------- |
-| `open`           | `boolean`                                   | -           |
-| `space`          | `"x"` \| `"y"` \| `"none"`                  | `"x"`       |
-| `entry`          | `MotionEffect` \| `"none"`                  | `"none"`    |
-| `exit`           | `MotionEffect` \| `"none"`                  | `mirror()`  |
-| `delay`          | `string`                                    | -           |
-| `span`           | `number` \| `[number, number]`              | -           |
-| `basis`          | `number`                                    | -           |
-| `gap`            | `number`                                    | `20`        |
-| `grow`           | `boolean`                                   | `false`     |
-| `height`         | `string`                                    | -           |
-| `onRest`         | `() => void`                                | -           |
-| `className`      | `string`                                    | -           |
-| `contentClassName` | `string`                                  | -           |
-| `style`          | `CSSProperties`                             | -           |
-| `onClick`        | `(e) => void`                               | -           |
+| Prop               | Tipo                           | Default    |
+| ------------------ | ------------------------------ | ---------- |
+| `open`             | `boolean`                      | -          |
+| `space`            | `"x"` \| `"y"` \| `"none"`     | `"x"`      |
+| `entry`            | `MotionEffect` \| `"none"`     | `"none"`   |
+| `exit`             | `MotionEffect` \| `"none"`     | `mirror()` |
+| `delay`            | `string`                       | -          |
+| `span`             | `number` \| `[number, number]` | -          |
+| `basis`            | `number`                       | -          |
+| `gap`              | `number`                       | `20`       |
+| `grow`             | `boolean`                      | `false`    |
+| `height`           | `string`                       | -          |
+| `onRest`           | `() => void`                   | -          |
+| `className`        | `string`                       | -          |
+| `contentClassName` | `string`                       | -          |
+| `style`            | `CSSProperties`                | -          |
+| `onClick`          | `(e) => void`                  | -          |
 
 `MotionEffect` è `"fade"` \| `"slide-up"` \| `"slide-down"` \| `"slide-left"`
 \| `"slide-right"`. Lo spazio di `Motion` a `span={2}` occupa due delle cinque
@@ -145,9 +138,9 @@ vicini.
 
 ### Swap
 
-| Prop             | Tipo                                        | Default    |
-| ---------------- | ------------------------------------------- | ---------- |
-| `swapKey`        | `unknown`                                   | -          |
-| `direction`      | `"forward"` \| `"back"`                     | `"forward"`|
-| `className`      | `string`                                    | -          |
-| `contentClassName` | `string`                                  | -          |
+| Prop               | Tipo                    | Default     |
+| ------------------ | ----------------------- | ----------- |
+| `swapKey`          | `unknown`               | -           |
+| `direction`        | `"forward"` \| `"back"` | `"forward"` |
+| `className`        | `string`                | -           |
+| `contentClassName` | `string`                | -           |

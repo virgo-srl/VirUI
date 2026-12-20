@@ -16,7 +16,7 @@
  * è da togliere
  */
 
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 import React from "react"
 
 const warn = createWarnings("Box")

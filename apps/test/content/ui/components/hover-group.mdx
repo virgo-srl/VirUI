@@ -1,8 +1,4 @@
-import {
-  HoverContent,
-  HoverGroup,
-  HoverTrigger,
-} from "@virgositesdev/ui/components/hover-group"
+import { HoverContent, HoverGroup, HoverTrigger } from "@virgo-srl/ui/components/hover-group"
 
 export const meta = {
   title: "Hover Group",
@@ -33,7 +29,7 @@ Trigger e contenuto possono stare **in qualsiasi ordine e a qualsiasi
 profondità** dentro il gruppo: è il motivo per cui esiste il componente invece
 di un `group-hover` di Tailwind, che richiede una relazione antenato-discendente.
 
-Possiamo separare `<HoverTrigger>` da `<HoverContent>`, l'importante è che `<HoverGroup>` circondi gli 
+Possiamo separare `<HoverTrigger>` da `<HoverContent>`, l'importante è che `<HoverGroup>` circondi gli
 altri due:
 
 <Preview>
@@ -44,9 +40,9 @@ altri due:
       </div>
     </HoverTrigger>
     <p className="dark:!text-white py-5">Qualcos'altro</p>
-      <HoverContent>
-        <span className="text-sm text-virgo">eccomi</span>
-      </HoverContent>
+    <HoverContent>
+      <span className="text-sm text-virgo">eccomi</span>
+    </HoverContent>
   </HoverGroup>
 </Preview>
 
@@ -54,12 +50,12 @@ altri due:
 
 `action` decide cosa succede al contenuto quando il gruppo è attivo.
 
-| Valore              | Effetto                                                    |
-| ------------------- | ---------------------------------------------------------- |
-| `make-visible`      | Invisibile a riposo, appare in hover. E' il default.         |
-| `make-invisible`    | Visibile a riposo, sparisce in hover.                       |
-| `mount`             | Non è nel DOM a riposo, ci entra in hover.                  |
-| `unmount`           | E' nel DOM a riposo, ne esce in hover.                       |
+| Valore           | Effetto                                              |
+| ---------------- | ---------------------------------------------------- |
+| `make-visible`   | Invisibile a riposo, appare in hover. E' il default. |
+| `make-invisible` | Visibile a riposo, sparisce in hover.                |
+| `mount`          | Non è nel DOM a riposo, ci entra in hover.           |
+| `unmount`        | E' nel DOM a riposo, ne esce in hover.               |
 
 La differenza fra visibilità e montaggio conta: `make-visible` tiene lo spazio
 occupato - quindi il layout non si muove - mentre `mount` lo aggiunge e lo
@@ -112,36 +108,36 @@ che il menu sia **anche** un trigger:
 ```
 
 <Note>
-  `activeClassName` si applica solo mentre il gruppo è attivo, sopra a
-  `className`: è il modo di cambiare aspetto senza scriverne due varianti.
+  `activeClassName` si applica solo mentre il gruppo è attivo, sopra a `className`: è il modo di
+  cambiare aspetto senza scriverne due varianti.
 </Note>
 
 ## Props
 
 ### HoverGroup
 
-| Prop        | Tipo        | Default             |
-| ----------- | ----------- | ------------------- |
-| `children`  | `ReactNode` | -                   |
-| `id`        | `string`    | generato, stabile   |
+| Prop        | Tipo        | Default                |
+| ----------- | ----------- | ---------------------- |
+| `children`  | `ReactNode` | -                      |
+| `id`        | `string`    | generato, stabile      |
 | `className` | `string`    | `relative w-fit h-fit` |
 
 ### HoverTrigger
 
-| Prop        | Tipo        | Default      |
-| ----------- | ----------- | ------------ |
-| `children`  | `ReactNode` | -            |
-| `disabled`  | `boolean`   | `false`      |
+| Prop        | Tipo        | Default       |
+| ----------- | ----------- | ------------- |
+| `children`  | `ReactNode` | -             |
+| `disabled`  | `boolean`   | `false`       |
 | `className` | `string`    | `w-fit h-fit` |
 
 ### HoverContent
 
-| Prop              | Tipo                                                          | Default          |
-| ----------------- | ------------------------------------------------------------- | ---------------- |
-| `children`        | `ReactNode`                                                   | -                |
-| `action`          | `make-visible` `make-invisible` `mount` `unmount`             | `"make-visible"` |
-| `className`       | `string`                                                      | -                |
-| `activeClassName` | `string`                                                      | -                |
+| Prop              | Tipo                                              | Default          |
+| ----------------- | ------------------------------------------------- | ---------------- |
+| `children`        | `ReactNode`                                       | -                |
+| `action`          | `make-visible` `make-invisible` `mount` `unmount` | `"make-visible"` |
+| `className`       | `string`                                          | -                |
+| `activeClassName` | `string`                                          | -                |
 
 C'è anche `useHoverGroup()` per leggere lo stato del gruppo da un componente
 dentro di esso.

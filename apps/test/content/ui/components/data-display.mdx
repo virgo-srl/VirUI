@@ -1,4 +1,4 @@
-import { DataDisplay } from "@virgositesdev/ui/components/data-display"
+import { DataDisplay } from "@virgo-srl/ui/components/data-display"
 
 export const meta = {
   title: "Data Display",
@@ -20,7 +20,12 @@ dense dove lo spazio verticale conta.
     <DataDisplay label="Potenza installata" className="dark:**:!text-white" data="12,4 kW" />
   </Variant>
   <Variant label="inline">
-    <DataDisplay label="Potenza installata" className="dark:**:!text-white" data="12,4 kW" type="inline" />
+    <DataDisplay
+      label="Potenza installata"
+      className="dark:**:!text-white"
+      data="12,4 kW"
+      type="inline"
+    />
   </Variant>
 </Variants>
 
@@ -28,15 +33,25 @@ dense dove lo spazio verticale conta.
 
 <Preview>
   <div className="flex flex-col gap-4 rounded-[12px] border p-4">
-    <DataDisplay type="inline" className="dark:**:!text-white" label="Cliente" data="Comune di Prato" />
-    <DataDisplay type="inline" className="dark:**:!text-white" label="Potenza installata" data="12,4 kW" />
+    <DataDisplay
+      type="inline"
+      className="dark:**:!text-white"
+      label="Cliente"
+      data="Comune di Prato"
+    />
+    <DataDisplay
+      type="inline"
+      className="dark:**:!text-white"
+      label="Potenza installata"
+      data="12,4 kW"
+    />
     <DataDisplay type="inline" className="dark:**:!text-white" label="Moduli" data={32} />
   </div>
 </Preview>
 
 <Note>
-  `data` accetta anche un `number`: i valori numerici si passano come sono,
-  senza convertirli a stringa nel punto d'uso.
+  `data` accetta anche un `number`: i valori numerici si passano come sono, senza convertirli a
+  stringa nel punto d'uso.
 </Note>
 
 ## Opzionale
@@ -64,10 +79,10 @@ la prop è la scelta di silenziare la coppia, non il comportamento standard.
 
 ## Props
 
-| Prop        | Tipo                        | Default      |
-| ----------- | --------------------------- | ------------ |
-| `label`     | `string`                    | -            |
-| `data`      | `string` `number`           | -            |
-| `type`      | `"inline"` `"columned"`     | `"columned"` |
-| `optional`  | `boolean`                   | `false`      |
-| `className` | `string`                    | -            |
+| Prop        | Tipo                    | Default      |
+| ----------- | ----------------------- | ------------ |
+| `label`     | `string`                | -            |
+| `data`      | `string` `number`       | -            |
+| `type`      | `"inline"` `"columned"` | `"columned"` |
+| `optional`  | `boolean`               | `false`      |
+| `className` | `string`                | -            |

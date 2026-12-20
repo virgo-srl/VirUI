@@ -12,7 +12,7 @@
 
 import { useId, type CSSProperties } from "react"
 import { IconDirection, WezyIcon } from "./lib/types"
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 
 const warn = createWarnings("Icon")
 

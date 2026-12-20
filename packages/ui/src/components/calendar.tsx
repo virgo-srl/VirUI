@@ -13,10 +13,10 @@
 
 import { useState } from "react"
 import { Button } from "./button"
-import { Chevron } from "@virgositesdev/icons/icon"
-import { IconDirection } from "@virgositesdev/icons/types"
+import { Chevron } from "@virgo-srl/icons/icon"
+import { IconDirection } from "@virgo-srl/icons/types"
 import { capitalize } from "../lib/utils"
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 
 const warn = createWarnings("Calendar")
 

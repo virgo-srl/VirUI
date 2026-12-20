@@ -1,5 +1,5 @@
-import { Arrow, Modify, Search } from "@virgositesdev/icons/icon"
-import { IconDirection } from "@virgositesdev/icons/types"
+import { Arrow, Modify, Search } from "@virgo-srl/icons/icon"
+import { IconDirection } from "@virgo-srl/icons/types"
 
 export const meta = {
   title: "gui",
@@ -18,8 +18,7 @@ Arrivano tutte dallo stesso modulo, una per nome. Il nome è quello riportato
 sotto ciascuna icona nel catalogo in fondo alla pagina.
 
 ```tsx
-import { Search, Check, Menu } from "@virgositesdev/icons/icon"
-
+import { Search, Check, Menu } from "@virgo-srl/icons/icon"
 ;<Search />
 ```
 
@@ -85,9 +84,8 @@ esporre parametri propri, in quanto una freccia priva di direzione non veicola
 alcun significato.
 
 ```tsx
-import { Arrow } from "@virgositesdev/icons/icon"
-import { IconDirection } from "@virgositesdev/icons/types"
-
+import { Arrow } from "@virgo-srl/icons/icon"
+import { IconDirection } from "@virgo-srl/icons/types"
 ;<Arrow direction={IconDirection.tr} />
 ```
 
@@ -110,11 +108,11 @@ valori predefiniti differenti; `direction` determina la direzione della punta;
 
 È l'enum che descrive la direzione della freccia. È definito in
 `packages/icons/src/lib/types.ts` e viene importato da
-`@virgositesdev/icons/types` (è inoltre riesportato da
-`@virgositesdev/ui/lib/types` per retrocompatibilità):
+`@virgo-srl/icons/types` (è inoltre riesportato da
+`@virgo-srl/ui/lib/types` per retrocompatibilità):
 
 ```tsx
-import { IconDirection } from "@virgositesdev/icons/types"
+import { IconDirection } from "@virgo-srl/icons/types"
 ```
 
 Era denominato `Direction` in `icon.tsx` ed è stato rinominato in

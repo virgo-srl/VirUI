@@ -1,10 +1,10 @@
 "use client"
 
 import { Dispatch, SetStateAction, useState } from "react"
-import { Slider } from "@virgositesdev/ui/components/slider"
-import { Cta } from "@virgositesdev/ui/components/cta"
-import { Accordion } from "@virgositesdev/ui/components/accordion"
-import { Notched, NotchedMask } from "@virgositesdev/ui/components/notched"
+import { Slider } from "@virgo-srl/ui/components/slider"
+import { Cta } from "@virgo-srl/ui/components/cta"
+import { Accordion } from "@virgo-srl/ui/components/accordion"
+import { Notched, NotchedMask } from "@virgo-srl/ui/components/notched"
 
 /**
  * Playground: anteprime vive dei componenti, da aprire prima di scrivere la

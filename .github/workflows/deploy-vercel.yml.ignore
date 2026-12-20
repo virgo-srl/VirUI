@@ -67,7 +67,7 @@ jobs:
         run: vercel pull --yes --environment=production
 
       # Rispetta buildCommand e rootDirectory presi da `vercel pull`, quindi
-      # passa dal turbo del monorepo e compila anche @virgositesdev/icons.
+      # passa dal turbo del monorepo e compila anche @virgo-srl/icons.
       - name: Build
         run: vercel build --prod
 

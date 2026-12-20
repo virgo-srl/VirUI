@@ -1,5 +1,5 @@
 import { NotificationDemo } from "@/components/docs/demos"
-import { Profile } from "@virgositesdev/icons/icon"
+import { Profile } from "@virgo-srl/icons/icon"
 
 export const meta = {
   title: "Notification",
@@ -21,9 +21,8 @@ export const meta = {
 
 <Note>
   Quasi sempre non si monta a mano: si chiama `notify()` e ci pensa
-  [NotificationProvider](/ui/components/notification-provider) a montarla,
-  impilarla e toglierla. Questa pagina descrive il riquadro; quella descrive il
-  modo normale di usarlo.
+  [NotificationProvider](/ui/components/notification-provider) a montarla, impilarla e toglierla.
+  Questa pagina descrive il riquadro; quella descrive il modo normale di usarlo.
 </Note>
 
 ## Durata
@@ -45,8 +44,8 @@ Con `duration={0}` la notifica è **permanente**: niente barra, niente conto all
 rovescia, resta finché non la si chiude.
 
 <Warning title="Con `duration={0}` serve un modo per uscire">
-  Senza scadenza, l'unica via d'uscita è `dismiss`. Una notifica permanente
-  senza `action` che la chiuda resta in pagina per sempre.
+  Senza scadenza, l'unica via d'uscita è `dismiss`. Una notifica permanente senza `action` che la
+  chiuda resta in pagina per sempre.
 </Warning>
 
 ## Icona
@@ -87,13 +86,13 @@ deve anche chiudere la notifica.
 
 ## Props
 
-| Prop       | Tipo                                                | Default  |
-| ---------- | --------------------------------------------------- | -------- |
-| `title`    | `string`                                            | -        |
-| `icon`     | `ReactNode`                                         | -        |
-| `duration` | `number`                                            | `3000`   |
-| `action`   | `ReactNode` \| `(dismiss: () => void) => ReactNode`  | -        |
-| `onEnd`    | `() => void`                                        | -        |
+| Prop       | Tipo                                                | Default |
+| ---------- | --------------------------------------------------- | ------- |
+| `title`    | `string`                                            | -       |
+| `icon`     | `ReactNode`                                         | -       |
+| `duration` | `number`                                            | `3000`  |
+| `action`   | `ReactNode` \| `(dismiss: () => void) => ReactNode` | -       |
+| `onEnd`    | `() => void`                                        | -       |
 
 `onEnd` viene chiamata quando la notifica è finita, dalla barra o da `dismiss`.
 La imposta il `NotificationProvider`; senza, la notifica si smonta da sola.

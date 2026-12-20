@@ -14,9 +14,9 @@
 import { useState } from "react"
 import { cl } from "../lib/utils"
 import { Motion } from "./motion"
-import { Chevron } from "@virgositesdev/icons/icon"
-import { IconDirection } from "@virgositesdev/icons/types"
-import { createWarnings } from "@virgositesdev/design-rules"
+import { Chevron } from "@virgo-srl/icons/icon"
+import { IconDirection } from "@virgo-srl/icons/types"
+import { createWarnings } from "@virgo-srl/design-rules"
 
 const warn = createWarnings("Accordion")
 

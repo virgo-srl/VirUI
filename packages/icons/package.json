@@ -64,7 +64,7 @@
   },
   "dependencies": {
     "glob": "^13.0.6",
-    "@virgositesdev/design-rules": "workspace:^"
+    "@virgo-srl/design-rules": "workspace:^"
   },
   "publishConfig": {
     "access": "restricted",

@@ -1,26 +1,21 @@
 "use client"
 
 import * as React from "react"
-import { Apple, ChevronRight, Google, Microsoft } from "@virgositesdev/icons/icon"
-import { Accordion } from "@virgositesdev/ui/components/accordion"
-import { Button } from "@virgositesdev/ui/components/button"
-import { Carousel, useCarousel } from "@virgositesdev/ui/components/carousel"
-import {
-  DnDOverlay,
-  DnDOverlayProvider,
-  Draggable,
-  Droppable,
-} from "@virgositesdev/ui/components/dnd"
-import { EditableText } from "@virgositesdev/ui/components/editable-text"
-import { fileIcon } from "@virgositesdev/ui/components/file-icon"
-import { Motion, Swap } from "@virgositesdev/ui/components/motion"
-import { Notification } from "@virgositesdev/ui/components/notification"
-import { NotificationProvider } from "@virgositesdev/ui/components/notification-provider"
-import { Slider } from "@virgositesdev/ui/components/slider"
-import { SocialAccess } from "@virgositesdev/ui/components/social-access"
-import { notify } from "@virgositesdev/ui/lib/notifications"
-import { DynamicPrompt } from "@virgositesdev/ui/components/dynamic-prompt"
-import { Calendar } from "@virgositesdev/ui/components/calendar"
+import { Apple, ChevronRight, Google, Microsoft } from "@virgo-srl/icons/icon"
+import { Accordion } from "@virgo-srl/ui/components/accordion"
+import { Button } from "@virgo-srl/ui/components/button"
+import { Carousel, useCarousel } from "@virgo-srl/ui/components/carousel"
+import { DnDOverlay, DnDOverlayProvider, Draggable, Droppable } from "@virgo-srl/ui/components/dnd"
+import { EditableText } from "@virgo-srl/ui/components/editable-text"
+import { fileIcon } from "@virgo-srl/ui/components/file-icon"
+import { Motion, Swap } from "@virgo-srl/ui/components/motion"
+import { Notification } from "@virgo-srl/ui/components/notification"
+import { NotificationProvider } from "@virgo-srl/ui/components/notification-provider"
+import { Slider } from "@virgo-srl/ui/components/slider"
+import { SocialAccess } from "@virgo-srl/ui/components/social-access"
+import { notify } from "@virgo-srl/ui/lib/notifications"
+import { DynamicPrompt } from "@virgo-srl/ui/components/dynamic-prompt"
+import { Calendar } from "@virgo-srl/ui/components/calendar"
 
 /**
  * Le anteprime che hanno bisogno di stato o di gestori.

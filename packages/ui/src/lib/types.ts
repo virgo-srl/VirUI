@@ -89,34 +89,34 @@ export enum SectionState {
 
 export {
   /**
-   * @deprecated Use `@virgositesdev/icons/lib/types`.
+   * @deprecated Use `@virgo-srl/icons/lib/types`.
    */
   IconDirection,
   /**
-   * @deprecated Use `@virgositesdev/icons/lib/types`.
+   * @deprecated Use `@virgo-srl/icons/lib/types`.
    */
   WezyIcon,
   /**
-   * @deprecated Use `@virgositesdev/icons/lib/types`.
+   * @deprecated Use `@virgo-srl/icons/lib/types`.
    */
   FileProviderEnum,
   /**
-   * @deprecated Use `@virgositesdev/icons/lib/types`.
+   * @deprecated Use `@virgo-srl/icons/lib/types`.
    */
   type FileProvider,
   /**
-   * @deprecated Use `@virgositesdev/icons/lib/types`.
+   * @deprecated Use `@virgo-srl/icons/lib/types`.
    */
   type FileKind,
   /**
-   * @deprecated Use `@virgositesdev/icons/lib/types`.
+   * @deprecated Use `@virgo-srl/icons/lib/types`.
    */
   type PreviewSource,
   /**
-   * @deprecated Use `@virgositesdev/icons/lib/types`.
+   * @deprecated Use `@virgo-srl/icons/lib/types`.
    */
   type ResolvedPreview,
-} from "@virgositesdev/icons/types"
+} from "@virgo-srl/icons/types"
 
 /**
  * Used in: `packages/ui/src/components/notched-button.tsx`, `packages/ui/src/index.tsx`, `apps/visualizer/app/page.tsx`
@@ -141,7 +141,7 @@ export type NotchSizes = Record<NotchSide, number>
 
 // I tipi di file (`FileProviderEnum`, `FileProvider`, `FileKind`,
 // `PreviewSource`, `ResolvedPreview`) sono riesportati in testa al file da
-// `@virgositesdev/icons/types`. `PreviewFile` resta qui: è il contratto
+// `@virgo-srl/icons/types`. `PreviewFile` resta qui: è il contratto
 // wire server -> UI, non un tipo di icona.
 
 /**
@@ -223,7 +223,8 @@ export enum MessageDirection {
  * Description: `contenuto di una riga di chat: testo Markdown e/o un allegato React. Almeno uno dei due, mai nessuno.`
  */
 export type MessageContent =
-  { text: string; attachment?: ReactNode } | { text?: string; attachment?: ReactNode }
+  | { text: string; attachment?: ReactNode }
+  | { text?: string; attachment?: ReactNode }
 
 /**
  * Used in: `packages/ui/src/components/chat-input.tsx`
@@ -237,7 +238,8 @@ export type MessageContent =
  * perché i nodi React non attraversano il confine server->UI.
  */
 export type SuggestedAnswers =
-  { textAnswers: string[]; ReactAnswer?: never } | { textAnswers?: never; ReactAnswer: ReactNode[] }
+  | { textAnswers: string[]; ReactAnswer?: never }
+  | { textAnswers?: never; ReactAnswer: ReactNode[] }
 
 /**
  * Used in: `packages/ui/src/components/chat-input.tsx`, `packages/ui/src/blocks/chat.tsx`

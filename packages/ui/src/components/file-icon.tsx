@@ -36,7 +36,7 @@ import {
   Onedrive,
   Pdf,
   Word,
-} from "@virgositesdev/icons/icon"
+} from "@virgo-srl/icons/icon"
 
 /** Firma comune di tutte le icone di icon.tsx usate qui. */
 export type FileIconComponent = React.ComponentType<{ size?: number }>

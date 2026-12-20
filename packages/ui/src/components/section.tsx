@@ -10,7 +10,7 @@
  */
 
 import { countChildren, isTestingEnvironment } from "../lib/utils"
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 
 /** Nome legato una volta sola: le chiamate sotto prendono solo codice e dettaglio. */
 const warn = createWarnings("Section")

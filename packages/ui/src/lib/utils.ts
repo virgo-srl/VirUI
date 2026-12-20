@@ -21,7 +21,7 @@ export function cl(...inputs: ClassValue[]) {
 /**
  * Alias di `cl` con il nome che si aspetta l'ecosistema shadcn/Kibo UI.
  * Ogni componente scaricato dal registry importa `cn` dall'alias `utils` di
- * components.json (qui: `@virgositesdev/ui/lib/utils`): esportando l'alias non
+ * components.json (qui: `@virgo-srl/ui/lib/utils`): esportando l'alias non
  * serve patchare a mano ogni file installato, e il codice interno può
  * continuare a usare `cl` senza doppioni di implementazione.
  *
@@ -60,11 +60,11 @@ export function countChildren(node: React.ReactNode): number {
 }
 
 /**
- * Re-export da `@virgositesdev/design-rules`, tenuto qui per retrocompatibilità:
+ * Re-export da `@virgo-srl/design-rules`, tenuto qui per retrocompatibilità:
  * gli import esistenti da `../lib/utils` continuano a funzionare, ma la
  * funzione vera sta nel pacchetto dedicato e per i nuovi import va usato quello.
  */
-export { isTestingEnvironment } from "@virgositesdev/design-rules"
+export { isTestingEnvironment } from "@virgo-srl/design-rules"
 
 /**
  * Function that returns an object representing all the tags used in the children.

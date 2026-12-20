@@ -1,5 +1,5 @@
-import { Button } from "@virgositesdev/ui/components/button"
-import { CustomSendIcon, Modify, Profile } from "@virgositesdev/icons/icon"
+import { Button } from "@virgo-srl/ui/components/button"
+import { CustomSendIcon, Modify, Profile } from "@virgo-srl/icons/icon"
 
 export const meta = {
   title: "Button",
@@ -23,9 +23,7 @@ export const meta = {
     <Button variant="secondary">Salva</Button>
   </Variant>
   <Variant label="destructive">
-    <Button variant="destructive">
-      Elimina
-    </Button>
+    <Button variant="destructive">Elimina</Button>
   </Variant>
   <Variant label="ghost">
     <Button variant="ghost">Salva</Button>
@@ -101,14 +99,14 @@ Possiamo anche aggiungere una descrizione:
 
 ## Props
 
-| Prop                 | Tipo                                                                                          | Default                      |
-| -------------------- | --------------------------------------------------------------------------------------------- | ---------------------------- |
-| `variant`            | `primary` `secondary` `destructive` `generic` `generic-black` `icon` `icon-square` `ghost`      | `primary`                    |
-| `requireConfirmation`| `boolean`                                                                                       | `variant === "destructive"`  |
-| `confirmationText`   | `string`                                                                                        | `"Conferma"`                 |
-| `startIcon`          | `ReactNode`                                                                                     | -                            |
-| `endIcon`            | `ReactNode`                                                                                     | -                            |
-| `description`        | `string`                                                                                        | -                            |
-| `textSide`           | `left` `center` `right`                                                                         | `center`                     |
+| Prop                  | Tipo                                                                                       | Default                     |
+| --------------------- | ------------------------------------------------------------------------------------------ | --------------------------- |
+| `variant`             | `primary` `secondary` `destructive` `generic` `generic-black` `icon` `icon-square` `ghost` | `primary`                   |
+| `requireConfirmation` | `boolean`                                                                                  | `variant === "destructive"` |
+| `confirmationText`    | `string`                                                                                   | `"Conferma"`                |
+| `startIcon`           | `ReactNode`                                                                                | -                           |
+| `endIcon`             | `ReactNode`                                                                                | -                           |
+| `description`         | `string`                                                                                   | -                           |
+| `textSide`            | `left` `center` `right`                                                                    | `center`                    |
 
 Tutto il resto (`onClick`, `disabled`, `type`, ...) arriva dritto al `<button>`.

@@ -18,7 +18,7 @@
  * modulo dai chiamanti storici tramite il re-export qui sotto.
  */
 
-import { fileIconByProvider } from "@virgositesdev/icons/file-icon"
+import { fileIconByProvider } from "@virgo-srl/icons/file-icon"
 import type { FileProviderEnum } from "../lib/types"
 import { Tag } from "./tag"
 

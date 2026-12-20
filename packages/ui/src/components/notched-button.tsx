@@ -21,7 +21,7 @@ import {
   isValidElement,
   cloneElement,
 } from "react"
-import { External } from "@virgositesdev/icons/icon"
+import { External } from "@virgo-srl/icons/icon"
 /**
  * @review - 2026-07-30
  * `NotchSide` e `NotchSizes` sono nel file unico dei tipi (lib/types.ts);

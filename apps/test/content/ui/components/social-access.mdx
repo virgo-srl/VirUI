@@ -19,7 +19,7 @@ export const meta = {
 ## I provider
 
 L'icona si passa dallo slot `icon` e viene da
-[`@virgositesdev/icons`](/icons/branding), gruppo `branding`: sono marchi altrui
+[`@virgo-srl/icons`](/icons/branding), gruppo `branding`: sono marchi altrui
 e si usano come sono, senza ricolorarli.
 
 <Variants columns={3}>
@@ -49,19 +49,18 @@ e si usano come sono, senza ricolorarli.
 </Preview>
 
 <Note>
-  `providerName` è il nome mostrato: va scritto come lo scrive il proprietario
-  del marchio - "Google", non "google" - perché è parte del marchio quanto
-  l'icona.
+  `providerName` è il nome mostrato: va scritto come lo scrive il proprietario del marchio -
+  "Google", non "google" - perché è parte del marchio quanto l'icona.
 </Note>
 
 ## Props
 
-| Prop           | Tipo                  | Default |
-| -------------- | --------------------- | ------- |
-| `providerName` | `string`              | -       |
-| `icon`         | `ReactElement`        | -       |
-| `onClick`      | `MouseEventHandler`   | -       |
-| `className`    | `string`              | -       |
+| Prop           | Tipo                | Default |
+| -------------- | ------------------- | ------- |
+| `providerName` | `string`            | -       |
+| `icon`         | `ReactElement`      | -       |
+| `onClick`      | `MouseEventHandler` | -       |
+| `className`    | `string`            | -       |
 
 `onClick` è obbligatoria: il componente non sa nulla di autenticazione, si
 limita a inoltrare il click a chi la gestisce.

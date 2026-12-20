@@ -1,5 +1,5 @@
-import { ChatMessageBox } from "@virgositesdev/ui/components/chat-message-box"
-import { MessageDirection } from "@virgositesdev/ui/lib/types"
+import { ChatMessageBox } from "@virgo-srl/ui/components/chat-message-box"
+import { MessageDirection } from "@virgo-srl/ui/lib/types"
 
 export const meta = {
   title: "ChatMessageBox",
@@ -53,12 +53,12 @@ davvero che c'è qualcosa da fermare.
 
 ## Props
 
-| Prop       | Tipo                                                                 | Default |
-| ---------- | -------------------------------------------------------------------- | ------- |
-| `messages` | `{ contents?, direction, isAsking?, files? }[]`                      | -       |
-| `status`   | `string`                                                             | -       |
-| `onStop`   | `() => void`                                                         | -       |
-| `className`| `string`                                                             | -       |
+| Prop        | Tipo                                            | Default |
+| ----------- | ----------------------------------------------- | ------- |
+| `messages`  | `{ contents?, direction, isAsking?, files? }[]` | -       |
+| `status`    | `string`                                        | -       |
+| `onStop`    | `() => void`                                    | -       |
+| `className` | `string`                                        | -       |
 
 - `contents` è `{ text?, attachment? }`: testo Markdown e/o un nodo React. Almeno
   uno dei due.

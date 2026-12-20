@@ -1,6 +1,6 @@
 import * as React from "react"
 
-import { fileIcon } from "@virgositesdev/icons/file-icon"
+import { fileIcon } from "@virgo-srl/icons/file-icon"
 
 import { Variant, Variants } from "@/components/docs/preview"
 

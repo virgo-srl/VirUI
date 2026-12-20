@@ -41,13 +41,13 @@ importers:
       '@shikijs/transformers':
         specifier: ^4.4.3
         version: 4.4.3
-      '@virgositesdev/design-rules':
+      '@virgo-srl/design-rules':
         specifier: workspace:^
         version: link:../../packages/design-rules
-      '@virgositesdev/icons':
+      '@virgo-srl/icons':
         specifier: workspace:^
         version: link:../../packages/icons
-      '@virgositesdev/ui':
+      '@virgo-srl/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       class-variance-authority:
@@ -147,7 +147,7 @@ importers:
 
   packages/icons:
     dependencies:
-      '@virgositesdev/design-rules':
+      '@virgo-srl/design-rules':
         specifier: workspace:^
         version: link:../design-rules
       glob:
@@ -187,10 +187,10 @@ importers:
       '@radix-ui/react-use-controllable-state':
         specifier: ^1.2.6
         version: 1.2.6(@types/react@19.2.2)(react@19.2.8)
-      '@virgositesdev/design-rules':
+      '@virgo-srl/design-rules':
         specifier: workspace:^
         version: link:../design-rules
-      '@virgositesdev/icons':
+      '@virgo-srl/icons':
         specifier: workspace:^
         version: link:../icons
       ai:

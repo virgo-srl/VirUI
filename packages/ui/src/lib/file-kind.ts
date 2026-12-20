@@ -9,10 +9,10 @@
 
 /**
  * @review - 2026-10-15
- * La logica di risoluzione vive in `@virgositesdev/icons/file-kind` (fonte
+ * La logica di risoluzione vive in `@virgo-srl/icons/file-kind` (fonte
  * di verità): `packages/icons/src/file-icon.tsx` ne aveva bisogno e la
  * importava con un percorso relativo fuori pacchetto, nel verso opposto alla
  * dipendenza dichiarata (UI -> icone). La riesportazione mantiene
- * compatibili gli import esistenti da `@virgositesdev/ui/lib/file-kind`.
+ * compatibili gli import esistenti da `@virgo-srl/ui/lib/file-kind`.
  */
-export * from "@virgositesdev/icons/file-kind"
+export * from "@virgo-srl/icons/file-kind"
