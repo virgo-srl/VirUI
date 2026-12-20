@@ -1,11 +1,11 @@
 {
-  "name": "@virgositesdev/design-rules",
+  "name": "@virgo-srl/design-rules",
   "version": "26.2.0",
   "sideEffects": false,
   "license": "PROPRIETARY",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/VirgoSitesDev/cui.git",
+    "url": "git+https://github.com/virgo-srl/VirUI.git",
     "directory": "packages/design-rules"
   },
   "files": [
