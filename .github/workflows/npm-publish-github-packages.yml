@@ -31,15 +31,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: "@virgositesdev/ui"
+          - name: "@virgo-srl/ui"
             dir: packages/ui
             # Build obbligatorio: gli exports puntano a ./dist/*, quindi senza
             # tsup il tarball verrebbe pubblicato senza componenti.
             build: "build"
-          - name: "@virgositesdev/icons"
+          - name: "@virgo-srl/icons"
             dir: packages/icons
             build: "build"
-          - name: "@virgositesdev/design-rules"
+          - name: "@virgo-srl/design-rules"
             dir: packages/design-rules
             # Build obbligatorio come per ui/icons: gli exports puntano a
             # ./dist/* e @virgositesdev/ui lo importa a runtime come dipendenza
@@ -64,7 +64,7 @@ jobs:
           node-version: 20
           cache: pnpm
           registry-url: https://npm.pkg.github.com
-          scope: "@virgositesdev"
+          scope: "@virgo-srl"
 
       - run: pnpm install --frozen-lockfile
 
@@ -102,7 +102,7 @@ jobs:
           # `pnpm publish` (a differenza di `npm publish`) riscrive le
           # dipendenze con protocollo "workspace:" nella version reale del
           # package prima di includere il package.json nel tarball: senza
-          # questo, "@virgositesdev/icons": "workspace:^" resterebbe letterale
+          # questo, "@virgo-srl/icons": "workspace:^" resterebbe letterale
           # nel pacchetto pubblicato e ne romperebbe l'installazione fuori dal
           # monorepo.
           echo "Pubblico $PKG_NAME@$version su $REGISTRY"
