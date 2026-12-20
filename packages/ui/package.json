@@ -5,7 +5,7 @@
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/virgo-srl/cui.git",
+    "url": "git+https://github.com/virgo-srl/VirUI.git",
     "directory": "packages/ui"
   },
   "publishConfig": {
