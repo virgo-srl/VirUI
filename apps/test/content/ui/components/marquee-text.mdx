@@ -1,9 +1,8 @@
-import { MarqueeText } from "@virgositesdev/ui/components/marquee-text"
+import { MarqueeText } from "@virgo-srl/ui/components/marquee-text"
 
 export const meta = {
   title: "Marquee Text",
-  description:
-    "Testo che scorre avanti e indietro quando non ci sta, e resta fermo quando ci sta.",
+  description: "Testo che scorre avanti e indietro quando non ci sta, e resta fermo quando ci sta.",
 }
 
 <Preview>
@@ -27,9 +26,7 @@ sarà lunga.
   </Variant>
   <Variant label="non ci sta: scorre">
     <div className="w-56 rounded-[12px] border p-3">
-      <MarqueeText>
-        Relazione tecnica impianto fotovoltaico 2026.pdf
-      </MarqueeText>
+      <MarqueeText>Relazione tecnica impianto fotovoltaico 2026.pdf</MarqueeText>
     </div>
   </Variant>
 </Variants>
@@ -40,9 +37,8 @@ durata risultante è comunque limitata fra 4 e 24 secondi, e ai due capi c'è un
 sosta perché il testo si possa leggere fermo.
 
 <Note>
-  Il testo per intero finisce sempre nel `title` del contenitore: resta
-  raggiungibile al passaggio del puntatore anche quando l'animazione è spenta da
-  `prefers-reduced-motion`.
+  Il testo per intero finisce sempre nel `title` del contenitore: resta raggiungibile al passaggio
+  del puntatore anche quando l'animazione è spenta da `prefers-reduced-motion`.
 </Note>
 
 ## Props

@@ -13,7 +13,7 @@
 
 import { memo, useDeferredValue, useEffect, useRef, useState } from "react"
 import type { Components } from "react-markdown"
-import { MessageAskingIcon, Stop } from "@virgositesdev/icons/icon"
+import { MessageAskingIcon, Stop } from "@virgo-srl/icons/icon"
 /**
  * @review - 2026-07-30
  * `Direction` (sent/received) e `MessageContent` vivono nel file unico dei

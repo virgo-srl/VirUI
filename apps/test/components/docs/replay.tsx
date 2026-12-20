@@ -2,9 +2,9 @@
 
 import * as React from "react"
 import { RotateCcwIcon } from "lucide-react"
-import { animate } from "@virgositesdev/ui/lib/transition"
+import { animate } from "@virgo-srl/ui/lib/transition"
 
-import { Button } from "@virgositesdev/ui/components/button"
+import { Button } from "@virgo-srl/ui/components/button"
 
 /**
  * Il tasto sta nell'header del riquadro e il contenuto animato nel corpo:
@@ -287,11 +287,7 @@ export function ReplayScope({
     replay()
   }, [beat, replay])
 
-  const value = React.useMemo(() => ({ replay, run, mounted }), [
-    replay,
-    run,
-    mounted,
-  ])
+  const value = React.useMemo(() => ({ replay, run, mounted }), [replay, run, mounted])
 
   // `display: contents` non crea un box: il <div> serve come antenato nel DOM
   // per il selettore CSS, e non tocca il layout dell'anteprima. Con l'hover
@@ -320,9 +316,7 @@ export function ReplayableStage({ children }: { children: React.ReactNode }) {
 
   if (!state) return <>{children}</>
 
-  return state.mounted ? (
-    <React.Fragment key={state.run}>{children}</React.Fragment>
-  ) : null
+  return state.mounted ? <React.Fragment key={state.run}>{children}</React.Fragment> : null
 }
 
 export function ReplayButton() {

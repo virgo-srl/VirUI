@@ -15,7 +15,7 @@
  * erano definiti in `packages/ui/src/lib/types.ts` e importati qui con un
  * percorso relativo (`../../ui/src/lib/types`) che scavalcava il confine di
  * pacchetto: la dipendenza dichiarata è UI -> icone
- * (`@virgositesdev/ui` dipende da `@virgositesdev/icons`), quindi il verso
+ * (`@virgo-srl/ui` dipende da `@virgo-srl/icons`), quindi il verso
  * dell'import era invertito e il tarball pubblicato delle icone non avrebbe
  * avuto quel file. Ora vivono qui; la UI li riesporta da `lib/types.ts` per
  * retrocompatibilità.
@@ -105,7 +105,15 @@ export type FileProvider = {
  * download.
  */
 export type FileKind =
-  "pdf" | "image" | "docx" | "sheet" | "slides" | "markdown" | "text" | "embed" | "unsupported"
+  | "pdf"
+  | "image"
+  | "docx"
+  | "sheet"
+  | "slides"
+  | "markdown"
+  | "text"
+  | "embed"
+  | "unsupported"
 
 /**
  * Contratto minimo che la risoluzione del tipo conosce di un file (URL più i

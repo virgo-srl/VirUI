@@ -1,10 +1,10 @@
 "use client"
 
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 import { Notched, NotchedMask } from "./notched"
 import { Button } from "./button"
-import { Arrow } from "@virgositesdev/icons/icon"
-import { IconDirection } from "@virgositesdev/icons/types"
+import { Arrow } from "@virgo-srl/icons/icon"
+import { IconDirection } from "@virgo-srl/icons/types"
 import { useIsMobile } from "../hooks/hooks"
 
 export interface CtaProps {

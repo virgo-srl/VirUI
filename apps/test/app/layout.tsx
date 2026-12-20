@@ -1,45 +1,40 @@
-import type { Metadata } from "next";
-import { Geist_Mono } from "next/font/google";
-import "./globals.css";
-import { getNavigation } from "@/lib/registry";
-import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
-import { AppSidebar } from "@/components/app-sidebar";
-import { DocsBreadcrumbs } from "@/components/docs/breadcrumbs";
-import { ThemeToggle } from "@/components/docs/theme-toggle";
-import { Separator } from "@/components/ui/separator";
-import { ThemeProvider } from "@/components/theme-provider";
-import { TooltipProvider } from "@/components/ui/tooltip";
+import type { Metadata } from "next"
+import { Geist_Mono } from "next/font/google"
+import "./globals.css"
+import { getNavigation } from "@/lib/registry"
+import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar"
+import { AppSidebar } from "@/components/app-sidebar"
+import { DocsBreadcrumbs } from "@/components/docs/breadcrumbs"
+import { ThemeToggle } from "@/components/docs/theme-toggle"
+import { Separator } from "@/components/ui/separator"
+import { ThemeProvider } from "@/components/theme-provider"
+import { TooltipProvider } from "@/components/ui/tooltip"
 
 /**
  * Il sans del design system è ibm-plex-sans, caricato da Typekit dentro
- * `@virgositesdev/ui/stylesheets/global.css`: da next/font arriva solo il mono.
+ * `@virgo-srl/ui/stylesheets/global.css`: da next/font arriva solo il mono.
  */
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
-});
+})
 
 export const metadata: Metadata = {
   title: {
     default: "Design System",
     template: "%s - Design System",
   },
-  description:
-    "Documentazione di @virgositesdev/ui e @virgositesdev/icons.",
-};
+  description: "Documentazione di @virgo-srl/ui e @virgo-srl/icons.",
+}
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
-  const nav = await getNavigation();
+  const nav = await getNavigation()
 
   return (
     // suppressHydrationWarning: next-themes scrive la classe del tema
     // sull'<html> prima dell'idratazione, quindi server e client differiscono
     // proprio lì - è previsto, e riguarda solo questo elemento.
-    <html
-      lang="en"
-      className={`${geistMono.variable} h-full antialiased`}
-      suppressHydrationWarning
-    >
+    <html lang="en" className={`${geistMono.variable} h-full antialiased`} suppressHydrationWarning>
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
           <TooltipProvider>
@@ -66,5 +61,5 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         </ThemeProvider>
       </body>
     </html>
-  );
+  )
 }

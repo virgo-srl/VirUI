@@ -1,15 +1,19 @@
 export const meta = {
   title: "Installation",
   description:
-    "@virgositesdev/ui e @virgositesdev/icons sono pubblicati su GitHub Packages con accesso ristretto: serve un token prima di installarli.",
+    "@virgo-srl/ui e @virgo-srl/icons sono pubblicati su GitHub Packages con accesso ristretto: serve un token prima di installarli.",
 }
+
+<Danger title="Repository spostata">
+  La repository di VirUI è stata spostata in [virgo-srl/VirUI](https://github.com/virgo-srl/VirUI).
+</Danger>
 
 ## 1. Autenticazione al registry
 
 Nella root del progetto, creare un file `.npmrc` che punta lo scope a GitHub Packages.
 
 ```npmrc
-@virgositesdev:registry=https://npm.pkg.github.com
+@virgo-srl:registry=https://npm.pkg.github.com
 ```
 
 Andare su [GitHub](https://github.com), accedere con l'account `virgositesdev`.
@@ -25,12 +29,12 @@ GITHUB_TOKEN=token_qui
 ## 2. Installazione
 
 ```bash
-pnpm add @virgositesdev/ui @virgositesdev/icons
+pnpm add @virgo-srl/ui @virgo-srl/icons
 ```
 
 ## 3. Configurazione Next.js
 
-`@virgositesdev/ui` è già compilato (pubblica dist/*.js + .d.ts) e non richiede
+`@virgo-srl/ui` è già compilato (pubblica dist/\*.js + .d.ts) e non richiede
 `transpilePackages`. Non serve aggiungerlo a `next.config.ts`.
 
 Se dovesse servire per altri pacchetti workspace interni, si può abilitare
@@ -42,7 +46,7 @@ Il foglio di stile del design system va importato per primo, prima di Tailwind:
 porta con sé tema, tipografia e animazioni.
 
 ```css
-@import "@virgositesdev/ui/stylesheets/global.css";
+@import "@virgo-srl/ui/stylesheets/global.css";
 @import "tailwindcss";
 ```
 
@@ -52,8 +56,8 @@ Ogni componente e ogni icona hanno un import diretto: niente barrel file, così
 il bundle prende solo quello che serve.
 
 ```tsx
-import { Button } from "@virgositesdev/ui/components/button"
-import { Search } from "@virgositesdev/icons/icon"
+import { Button } from "@virgo-srl/ui/components/button"
+import { Search } from "@virgo-srl/icons/icon"
 
 export function Example() {
   return (

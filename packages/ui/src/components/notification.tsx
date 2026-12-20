@@ -17,7 +17,7 @@ import { cl } from "../lib/utils"
 
 /**
  * @review - 2026-09-03
- * La notifica è RISCRITTA QUI e non più presa da `@virgositesdev/ui`.
+ * La notifica è RISCRITTA QUI e non più presa da `@virgo-srl/ui`.
  *
  * Non è una scelta di stile: quella del pacchetto si anima con `<Animated
  * engine="view-transition">` e con le keyframe `vt-enter-up`/`vt-exit-up`, cioè

@@ -1,6 +1,6 @@
-import * as Icons from "@virgositesdev/icons/icon"
+import * as Icons from "@virgo-srl/icons/icon"
 
-import { type IconCategory } from "@virgositesdev/icons/catalog"
+import { type IconCategory } from "@virgo-srl/icons/catalog"
 
 import { Variant, Variants } from "@/components/docs/preview"
 import { getRegistry } from "@/lib/registry"
@@ -40,9 +40,7 @@ export async function IconGrid({ category }: { category: IconCategory }) {
   return (
     <Variants columns={4}>
       {entries.map((entry) => {
-        const Icon = (Icons as Record<string, unknown>)[entry.name] as
-          | IconComponent
-          | undefined
+        const Icon = (Icons as Record<string, unknown>)[entry.name] as IconComponent | undefined
 
         return (
           <Variant key={entry.name} label={entry.name}>
@@ -51,9 +49,7 @@ export async function IconGrid({ category }: { category: IconCategory }) {
             ) : (
               // L'icona è nel registry (il sorgente la esporta) ma non arriva
               // dal modulo `icon`: si dice qui invece di rompere la pagina.
-              <span className="text-[11px] text-muted-foreground">
-                non esportata
-              </span>
+              <span className="text-[11px] text-muted-foreground">non esportata</span>
             )}
           </Variant>
         )

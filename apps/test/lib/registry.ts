@@ -2,15 +2,8 @@ import fs from "node:fs/promises"
 import path from "node:path"
 import { cache } from "react"
 
-import {
-  ICON_CATEGORIES,
-  type IconCategory,
-  iconCategory,
-} from "@virgositesdev/icons/catalog"
-import {
-  ERROR_CATEGORIES,
-  type ErrorCategory,
-} from "@virgositesdev/design-rules"
+import { ICON_CATEGORIES, type IconCategory, iconCategory } from "@virgo-srl/icons/catalog"
+import { ERROR_CATEGORIES, type ErrorCategory } from "@virgo-srl/design-rules"
 
 import { kebab, titleize } from "@/lib/text"
 
@@ -73,10 +66,7 @@ async function filesIn(dir: string, extension: string): Promise<string[]> {
   }
   return entries
     .filter(
-      (entry) =>
-        entry.isFile() &&
-        entry.name.endsWith(extension) &&
-        !entry.name.startsWith("_")
+      (entry) => entry.isFile() && entry.name.endsWith(extension) && !entry.name.startsWith("_"),
     )
     .map((entry) => entry.name.slice(0, -extension.length))
     .sort()
@@ -97,13 +87,11 @@ async function exportedIcons(dir: string): Promise<IconEntry[]> {
       names.add(match[1])
     }
   }
-  return [...names]
-    .sort()
-    .map((name) => ({
-      name,
-      slug: kebab(name),
-      category: iconCategory(name),
-    }))
+  return [...names].sort().map((name) => ({
+    name,
+    slug: kebab(name),
+    category: iconCategory(name),
+  }))
 }
 
 export const getRegistry = cache(async (): Promise<Registry> => {
@@ -121,7 +109,7 @@ export const getRegistry = cache(async (): Promise<Registry> => {
 /** Gli slug che hanno un .mdx in `content/<area>`. */
 export const documentedSlugs = cache(
   async (area: string): Promise<Set<string>> =>
-    new Set(await filesIn(path.join(process.cwd(), "content", area), ".mdx"))
+    new Set(await filesIn(path.join(process.cwd(), "content", area), ".mdx")),
 )
 
 export const getNavigation = cache(async (): Promise<NavItem[]> => {
@@ -149,13 +137,11 @@ export const getNavigation = cache(async (): Promise<NavItem[]> => {
        * tenuta qui: un'icona nuova entra nella sua pagina da sola.
        */
       items: [
-        ...(Object.keys(ICON_CATEGORIES) as IconCategory[]).map(
-          (category) => ({
-            title: ICON_CATEGORIES[category].label,
-            href: `/icons/${category}`,
-            documented: true,
-          })
-        ),
+        ...(Object.keys(ICON_CATEGORIES) as IconCategory[]).map((category) => ({
+          title: ICON_CATEGORIES[category].label,
+          href: `/icons/${category}`,
+          documented: true,
+        })),
         /**
          * Non è un gruppo del catalogo, ed è scritta a mano per questo:
          * `file-icon.tsx` non esporta icone, esporta la scelta di quale icona
@@ -187,18 +173,16 @@ export const getNavigation = cache(async (): Promise<NavItem[]> => {
        * quindi la spiegazione sta scritta una volta sola in cima alla pagina e
        * sotto resta il catalogo dei codici (`201`, `202`, ...) con messaggio
        * ed esempio di output. Le categorie arrivano dal pacchetto
-       * `@virgositesdev/design-rules`, non da una lista tenuta qui: un codice
+       * `@virgo-srl/design-rules`, non da una lista tenuta qui: un codice
        * nuovo si documenta da solo.
        */
       items: [
         { title: "Overview", href: "/errors", documented: true },
-        ...(Object.keys(ERROR_CATEGORIES) as ErrorCategory[]).map(
-          (category) => ({
-            title: category,
-            href: `/errors/${category}`,
-            documented: true,
-          })
-        ),
+        ...(Object.keys(ERROR_CATEGORIES) as ErrorCategory[]).map((category) => ({
+          title: category,
+          href: `/errors/${category}`,
+          documented: true,
+        })),
       ],
     },
   ]

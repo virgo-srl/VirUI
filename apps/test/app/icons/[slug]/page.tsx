@@ -1,9 +1,6 @@
 import { notFound } from "next/navigation"
 
-import {
-  ICON_CATEGORIES,
-  type IconCategory,
-} from "@virgositesdev/icons/catalog"
+import { ICON_CATEGORIES, type IconCategory } from "@virgo-srl/icons/catalog"
 
 import { DocShell } from "@/components/docs/doc-shell"
 import { IconGrid } from "@/components/docs/icon-grid"
@@ -46,9 +43,7 @@ export default async function Page({ params }: PageProps<"/icons/[slug]">) {
   return (
     <DocShell
       title={doc?.meta?.title ?? ICON_CATEGORIES[category].label}
-      description={
-        doc?.meta?.description ?? ICON_CATEGORIES[category].description
-      }
+      description={doc?.meta?.description ?? ICON_CATEGORIES[category].description}
       source="packages/icons/src/icon.tsx"
     >
       {Content ? <Content /> : null}

@@ -1,9 +1,9 @@
-@import "@virgositesdev/ui/stylesheets/global.css";
+@import "@virgo-srl/ui/stylesheets/global.css";
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-/* I componenti di @virgositesdev/ui vengono compilati dallo src in dev
+/* I componenti di @virgo-srl/ui vengono compilati dallo src in dev
    (condizione development + transpilePackages), ma il @source interno al suo
    global.css non viene scandito da questo build: le utility usate SOLO dal
    pacchetto (h-11, inset-x-0, top-1/2, ...) restavano fuori dal CSS finale. */
@@ -14,7 +14,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  /* `--font-ibm-plex-sans` arriva dal @theme di @virgositesdev/ui: senza
+  /* `--font-ibm-plex-sans` arriva dal @theme di @virgo-srl/ui: senza
      questo rimando `--font-sans` puntava a se stesso e il valore, circolare,
      veniva scartato - il testo cadeva sul font di default del browser. */
   --font-sans: var(--font-ibm-plex-sans);

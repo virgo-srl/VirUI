@@ -25,9 +25,9 @@ import React, {
   isValidElement,
   cloneElement,
 } from "react"
-import { Arrow } from "@virgositesdev/icons/icon"
+import { Arrow } from "@virgo-srl/icons/icon"
 import { IconDirection } from "../lib/types"
-import { createWarnings } from "@virgositesdev/design-rules"
+import { createWarnings } from "@virgo-srl/design-rules"
 
 const warn = createWarnings("Carousel")
 

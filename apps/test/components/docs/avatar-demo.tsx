@@ -1,8 +1,8 @@
 "use client"
 
 import * as React from "react"
-import { Avatar } from "@virgositesdev/ui/components/avatar"
-import { Profile } from "@virgositesdev/icons/icon"
+import { Avatar } from "@virgo-srl/ui/components/avatar"
+import { Profile } from "@virgo-srl/icons/icon"
 
 /**
  * L'anteprima del caso "foto modificabile".
@@ -17,7 +17,10 @@ import { Profile } from "@virgositesdev/icons/icon"
  * davvero, con l'immagine già ritagliata a quadrato da `cropToSquare`.
  */
 export function AvatarEditDemo() {
-  const [imageUrl = "https://yt3.googleusercontent.com/ytc/AIdro_kr6K99mtSewtdpf_F7xWQjJs0_KyYfbCjlGMRHD38MEA=s160-c-k-c0x00ffffff-no-rj", setImageUrl] = React.useState<string | undefined>()
+  const [
+    imageUrl = "https://yt3.googleusercontent.com/ytc/AIdro_kr6K99mtSewtdpf_F7xWQjJs0_KyYfbCjlGMRHD38MEA=s160-c-k-c0x00ffffff-no-rj",
+    setImageUrl,
+  ] = React.useState<string | undefined>()
 
   // L'URL creato per l'anteprima va revocato, o resta appeso in memoria
   // finché non si lascia la pagina.
