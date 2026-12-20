@@ -1,11 +1,11 @@
 {
-  "name": "@virgositesdev/icons",
+  "name": "@virgo-srl/icons",
   "version": "26.3.3",
   "sideEffects": false,
   "license": "PROPRIETARY",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/VirgoSitesDev/cui.git",
+    "url": "git+https://github.com/virgo-srl/VirUI.git",
     "directory": "packages/icons"
   },
   "files": [
